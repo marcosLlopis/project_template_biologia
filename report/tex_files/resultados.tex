@@ -321,3 +321,71 @@ Umbral & Nodos & Genes sin interacción & Aristas & Componentes & Comunidades & 
 \caption{Cambios en el tamaño de la red, las aristas, la transitividad y la modularidad al variar el umbral de STRING.}
 \label{fig:sensibilidad_umbral}
 \end{figure}
+
+
+
+\subsection{Comparación con redes aleatorizadas}
+
+Se compararon las propiedades de la red original
+con las de 1000 redes aleatorizadas que conservaron
+el número de nodos, aristas y el grado individual
+de cada proteína.
+
+La transitividad global de la red original fue
+de 0.6263, mientras que las redes aleatorizadas
+presentaron una media de 0.1603 y una desviación
+típica de 0.0222.
+
+Por tanto, la transitividad observada fue
+aproximadamente 3.91 veces superior a la media
+del modelo nulo.
+
+La modularidad de Louvain de la red original
+fue de 0.5688, frente a una media de 0.3243
+y una desviación típica de 0.0165 en las
+redes aleatorizadas.
+
+En ambos casos se obtuvo un valor p empírico
+de 0.000999. Ninguna de las 1000 simulaciones
+alcanzó o superó los valores originales.
+
+\begin{table}[htbp]
+\centering
+\caption{Comparación de la transitividad y la
+modularidad de la red original con 1000 redes
+aleatorizadas que conservan la secuencia de grados.}
+\label{tab:redes_aleatorizadas}
+
+\begin{tabular}{lrrrr}
+\hline
+Métrica & Original & Media aleatoria &
+Desv. típica & $p$ empírico \\
+\hline
+Transitividad & 0.6263 & 0.1603 & 0.0222 & 0.0010 \\
+Modularidad & 0.5688 & 0.3243 & 0.0165 & 0.0010 \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]
+{../results/analisis_avanzado/redes_aleatorizadas.pdf}
+\caption{Distribuciones de transitividad y modularidad
+obtenidas mediante 1000 redes aleatorizadas que
+conservan el grado de los nodos. Las líneas rojas
+representan los valores observados en la red original.}
+\label{fig:redes_aleatorizadas}
+\end{figure}
+
+El número de componentes conexas también
+presentó diferencias entre las redes.
+
+Mientras que la red original estaba formada
+por tres componentes conexas, 960 de las
+redes aleatorizadas presentaron una única
+componente y 40 presentaron dos.
+
+Por tanto, el modelo nulo empleado conservó
+la distribución del grado, pero no la
+fragmentación de la red original.

@@ -180,3 +180,76 @@ comunitaria dependen del umbral seleccionado.
 Por ello, las conclusiones obtenidas para
 la red principal deben interpretarse teniendo
 en cuenta esta decisión metodológica.
+
+
+
+\subsection{Comparación con un modelo nulo de redes aleatorizadas}
+
+La comparación con 1000 redes aleatorizadas permitió
+evaluar si las propiedades topológicas observadas
+podían explicarse únicamente por la distribución
+del grado de las proteínas.
+
+La red original presentó una transitividad de
+0.6263, considerablemente superior a la media
+de 0.1603 obtenida en las redes aleatorizadas.
+
+Esta diferencia indica que las asociaciones
+entre proteínas presentan una tendencia al
+agrupamiento local mayor que la esperada bajo
+un modelo nulo que conserva el grado individual
+de cada nodo.
+
+Asimismo, la modularidad de Louvain fue de
+0.5688 en la red original, frente a una media
+de 0.3243 en las redes aleatorizadas.
+
+En ambos contrastes se obtuvo un valor
+p empírico de 0.000999, puesto que ninguna
+de las 1000 simulaciones alcanzó o superó
+los valores originales.
+
+Estos resultados proporcionan evidencia
+de que la organización de las conexiones
+no puede explicarse únicamente por la
+secuencia de grados bajo el modelo nulo
+considerado.
+
+Desde una perspectiva biológica, el
+agrupamiento observado es compatible
+con la existencia de conjuntos de proteínas
+que participan en procesos relacionados,
+como la síntesis del precursor de
+N-glicosilación y el transporte intracelular.
+
+Sin embargo, esta interpretación debe
+considerarse junto con el enriquecimiento
+funcional y la composición de las comunidades,
+ya que las propiedades topológicas por sí
+solas no permiten demostrar funciones
+biológicas concretas.
+
+Además, el procedimiento de aleatorización
+no conservó el número de componentes conexas.
+Mientras que la red original presentaba tres,
+el 96\% de las redes aleatorizadas presentó
+una única componente y el 4\% presentó dos.
+
+Esta diferencia en la fragmentación puede
+influir en las métricas obtenidas,
+especialmente en la modularidad, por lo que
+constituye una limitación del contraste.
+
+Por otra parte, STRING integra distintas
+fuentes de evidencia sobre asociaciones
+proteicas. Por ello, el agrupamiento observado
+también puede estar condicionado por la
+información funcional utilizada para construir
+la red.
+
+En consecuencia, los resultados respaldan
+una organización topológica no aleatoria
+respecto al modelo nulo utilizado, pero
+no demuestran por sí solos relaciones
+causales ni interacciones físicas directas
+entre todas las proteínas conectadas.

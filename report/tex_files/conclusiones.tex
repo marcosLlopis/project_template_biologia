@@ -1,44 +1,83 @@
+
 \section{Conclusiones}
 
-El análisis de HP:0012347 recuperó una red de 41 genes con 106 asociaciones a un umbral STRING de 800; nueve genes de la lista inicial no tuvieron interacciones que superaran ese corte. La red se organizó en siete comunidades de Louvain. El enriquecimiento global y el análisis de las comunidades señalaron procesos relacionados con la N-glicosilación y la biosíntesis de glicoproteínas, así como con el transporte y la localización intracelular de proteínas.
+El análisis de los genes asociados al fenotipo
+HP:0012347 permitió construir una red de
+41 proteínas y 106 asociaciones utilizando
+STRING con un umbral de confianza de 800.
+Nueve de los 50 genes iniciales quedaron
+fuera de la red al no presentar asociaciones
+que superaran dicho umbral.
 
-Los resultados dependen del umbral de STRING, de las anotaciones disponibles y del fondo elegido para el enriquecimiento. Por ello, las comunidades y los términos GO se interpretan como patrones de asociación funcional que ayudan a describir los genes, no como prueba de causalidad.
+El algoritmo de Louvain identificó siete
+comunidades, y el enriquecimiento funcional
+permitió relacionar distintos grupos de genes
+con procesos de N-glicosilación, biosíntesis
+de glicoproteínas y transporte intracelular.
 
-El análisis topológico complementó los resultados
-obtenidos mediante la detección de comunidades y
-el enriquecimiento funcional, mostrando una
-distribución heterogénea del grado de las proteínas,
-con un coeficiente de variación del 53.30\%.
+El análisis topológico mostró una distribución
+heterogénea del grado, con un coeficiente de
+variación del 53.30\%. Los genes \textit{ALG1}
+y \textit{ALG3} presentaron la mayor conectividad,
+con 11 asociaciones cada uno, y las diez
+proteínas con mayor grado pertenecieron a
+las comunidades 1 y 2.
 
-Los genes \textit{ALG1} y \textit{ALG3} presentaron
-la mayor conectividad de la red, identificándose
-como candidatos a hubs estructurales.
+Las medidas de centralidad permitieron
+identificar diferentes perfiles de relevancia
+estructural. Mientras que \textit{ALG1} y
+\textit{ALG3} destacaron por su conectividad,
+\textit{ALG2} presentó la mayor intermediación
+y \textit{MPI} el mayor coeficiente de
+participación entre comunidades. Asimismo,
+se identificaron seis puntos de articulación,
+cuya eliminación individual incrementaría
+el número de componentes conexas de la red.
 
-Las diez proteínas incluidas en el ranking de mayor
-grado pertenecieron a los clusters 1 y 2, lo que
-permitió relacionar las propiedades topológicas de
-la red con su organización en comunidades.
+El análisis de sensibilidad mostró que las
+propiedades topológicas dependen del umbral
+de confianza seleccionado. Al aumentar el
+umbral de STRING de 600 a 900, el número de
+proteínas disminuyó de 46 a 38 y las
+asociaciones de 173 a 78, mientras que la
+modularidad aumentó de 0.4168 a 0.6559.
+Estas diferencias reflejan cambios en la
+estructura de las redes obtenidas, sin
+implicar necesariamente una mayor
+representatividad biológica.
 
-En conjunto, la combinación de análisis topológicos
-y funcionales permitió obtener una caracterización
-más completa de la organización molecular de los
-genes asociados a la alteración de la N-glicosilación
-de proteínas.
+La comparación con 1000 redes aleatorizadas
+que conservaban la secuencia de grados mostró
+una transitividad de 0.6263 frente a una media
+aleatoria de 0.1603 y una modularidad de 0.5688
+frente a 0.3243, respectivamente. Ambos
+contrastes presentaron un valor p empírico
+aproximado de 0.001.
 
-El análisis de centralidades permitió identificar
-diferentes perfiles de relevancia estructural.
+Estos resultados indican que el agrupamiento
+local y la modularidad de la red original
+son superiores a los esperados bajo el
+modelo nulo utilizado, proporcionando
+evidencia de una organización topológica
+que no se explica únicamente por la
+distribución del grado.
 
-Mientras que ALG1 y ALG3 destacaron por su elevada
-conectividad, ALG2 presentó la mayor intermediación
-y MPI el mayor coeficiente de participación entre
-comunidades.
+No obstante, los resultados están condicionados
+por el umbral de STRING, las anotaciones
+funcionales disponibles y las características
+del modelo de aleatorización, que no conservó
+el número de componentes conexas. Además,
+las asociaciones de STRING no representan
+necesariamente interacciones físicas directas
+ni permiten establecer relaciones causales.
 
-La identificación de seis puntos de articulación
-reveló la existencia de proteínas potencialmente
-relevantes para el mantenimiento de la conectividad
-de la red.
+En conjunto, la integración del análisis
+topológico, la detección de comunidades,
+el enriquecimiento funcional y la comparación
+con modelos nulos permitió caracterizar
+desde diferentes perspectivas la organización
+de las proteínas asociadas a la alteración
+de la N-glicosilación.
 
-Estos resultados ponen de manifiesto la utilidad de
-combinar diferentes medidas topológicas para
-caracterizar la organización de las proteínas
-asociadas al fenotipo HP:0012347.
+
+

@@ -145,3 +145,54 @@ sensibilidad de las propiedades topológicas
 y de la estructura comunitaria frente
 a distintos niveles de confianza
 en las asociaciones de STRING.
+
+
+
+\subsection{Comparación con redes aleatorizadas}
+
+Para evaluar si las propiedades estructurales
+observadas en la red podían explicarse únicamente
+por la distribución del grado, se realizó una
+comparación con 1000 redes aleatorizadas.
+
+Se utilizó como referencia la red construida
+con un umbral de confianza STRING de 800,
+formada por 41 nodos y 106 aristas.
+
+Las redes aleatorizadas se generaron mediante
+intercambios de aristas con la función
+\texttt{rewire()} del paquete \texttt{igraph},
+utilizando el método \texttt{keeping\_degseq()}.
+
+Este procedimiento conservó el número de nodos,
+el número de aristas y el grado individual de
+cada proteína, modificando únicamente la
+organización de las conexiones.
+
+En cada simulación se realizaron 20 intercambios
+por cada arista de la red original, utilizando
+una semilla de aleatorización de 123.
+
+Para cada red se calcularon la transitividad
+global y la modularidad de la partición
+obtenida mediante Louvain.
+
+Los valores observados se compararon con
+la distribución de los resultados aleatorizados.
+
+Se calcularon valores p empíricos unilaterales
+mediante la expresión:
+
+\begin{equation}
+p_{\mathrm{emp}} =
+\frac{b+1}{B+1}
+\end{equation}
+
+donde $B=1000$ representa el número total de
+simulaciones y $b$ el número de simulaciones
+cuyo valor fue igual o superior al observado.
+
+También se registró el número de componentes
+conexas de las redes aleatorizadas, dado que
+el procedimiento no conserva necesariamente
+la fragmentación original.
