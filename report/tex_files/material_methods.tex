@@ -11,7 +11,7 @@ Con el objetivo de caracterizar la organización
 estructural de la red de asociaciones proteicas
 del fenotipo HP:0012347, se realizó un análisis
 topológico mediante el paquete \texttt{igraph}
-del lenguaje de programación R.
+del lenguaje de programación R \cite{Csardi2006}.
 
 La red se construyó utilizando STRING v12.5,
 considerando un umbral de confianza de 800.
@@ -79,10 +79,12 @@ La centralidad de autovector se calculó sobre
 la componente conexa mayor, mientras que
 PageRank se obtuvo sobre la red completa.
 
+
 Para estudiar la conectividad entre las siete
 comunidades identificadas mediante Louvain, se
 calculó el número de conexiones externas de
-cada nodo y el coeficiente de participación:
+cada nodo y el coeficiente de participación
+\cite{Guimera2005}:
 
 \begin{equation}
 P_i = 1 - \sum_{s=1}^{M}
@@ -164,10 +166,9 @@ intercambios de aristas con la función
 \texttt{rewire()} del paquete \texttt{igraph},
 utilizando el método \texttt{keeping\_degseq()}.
 
-Este procedimiento conservó el número de nodos,
-el número de aristas y el grado individual de
-cada proteína, modificando únicamente la
-organización de las conexiones.
+Este procedimiento se basa en la aleatorización
+de redes conservando su secuencia de grados
+\cite{Maslov2002}.
 
 En cada simulación se realizaron 20 intercambios
 por cada arista de la red original, utilizando
@@ -213,10 +214,10 @@ En primer lugar, se eliminó individualmente cada
 proteína y se registraron el número de componentes
 conexas y el tamaño de la componente mayor.
 
-Posteriormente, se compararon tres estrategias de
-eliminación acumulativa: selección de proteínas
-por grado descendente, selección por centralidad
-de intermediación descendente y selección aleatoria.
+La comparación entre eliminaciones aleatorias
+y dirigidas permite estudiar la tolerancia de
+una red frente a fallos y ataques estructurales
+\cite{Albert2000}.
 
 Los rankings de grado e intermediación se calcularon
 sobre la red original y se mantuvieron fijos durante
