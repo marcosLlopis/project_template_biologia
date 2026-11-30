@@ -137,3 +137,46 @@ la gravedad del fenotipo.
 Estos hallazgos constituyen una base para evaluar
 posteriormente la vulnerabilidad y robustez de la red
 mediante simulaciones de eliminación de nodos.
+
+
+
+\subsection{Influencia del umbral de confianza de STRING}
+
+El análisis de sensibilidad mostró que la elección
+del umbral de confianza de STRING influye en la
+estructura de la red obtenida.
+
+Al aumentar el umbral de 600 a 900, el número
+de nodos disminuyó de 46 a 38 y el número de
+aristas de 173 a 78. Esta reducción refleja
+la exclusión progresiva de asociaciones que
+no alcanzan los niveles de confianza más
+restrictivos.
+
+Aunque la densidad disminuyó de 0.1671 a
+0.1110, la transitividad global aumentó de
+0.6079 a 0.6850. Esto sugiere que las
+asociaciones conservadas presentan una
+mayor tendencia al agrupamiento local.
+
+La modularidad de Louvain también aumentó,
+pasando de 0.4168 a 0.6559. Sin embargo,
+este incremento debe interpretarse con
+precaución, ya que cada umbral produce una
+red con diferente número de nodos, aristas
+y componentes conexas.
+
+Por tanto, una mayor modularidad no implica
+necesariamente que la red obtenida sea
+biológicamente más representativa.
+
+El umbral de 800 permitió trabajar con una
+red de 41 nodos y 106 asociaciones, manteniendo
+un criterio de confianza elevado.
+
+En conjunto, estos resultados muestran que
+las métricas topológicas y la estructura
+comunitaria dependen del umbral seleccionado.
+Por ello, las conclusiones obtenidas para
+la red principal deben interpretarse teniendo
+en cuenta esta decisión metodológica.

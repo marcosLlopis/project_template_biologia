@@ -114,6 +114,34 @@ que las comparaciones que incluían cercanía o
 centralidad de autovector quedaron restringidas
 a la componente conexa mayor.
 
-\subsection{Sensibilidad al umbral de STRING}
 
-Se evalúa la sensibilidad de la red a tres umbrales de confianza: 600, 800 y 900. Se mantienen constantes el fenotipo HP:0012347, STRING v12.5, el taxón humano 9606 y la semilla 123 para Louvain. En cada umbral se reconstruye la red a partir de los mismos genes mapeados. Los genes sin interacciones por encima del umbral se contabilizan aparte y no se incluyen entre los nodos al calcular las métricas topológicas.
+\subsection{Análisis de sensibilidad al umbral de STRING}
+
+Para evaluar la dependencia de los resultados
+respecto al umbral de confianza seleccionado,
+se realizó un análisis de sensibilidad
+utilizando tres puntuaciones mínimas de
+STRING: 600, 800 y 900.
+
+Para cada umbral se construyó una red de
+asociaciones proteicas a partir de los mismos
+50 genes asociados al fenotipo HP:0012347.
+
+Se calcularon el número de nodos y aristas,
+el grado medio, la densidad, la transitividad
+global y el número de componentes conexas.
+
+Asimismo, se aplicó el algoritmo de Louvain
+para identificar comunidades y calcular
+la modularidad correspondiente.
+
+Se compararon los resultados obtenidos
+con los tres umbrales, utilizando como
+referencia principal la red construida
+con una puntuación mínima de 800.
+
+Este procedimiento permitió evaluar la
+sensibilidad de las propiedades topológicas
+y de la estructura comunitaria frente
+a distintos niveles de confianza
+en las asociaciones de STRING.
