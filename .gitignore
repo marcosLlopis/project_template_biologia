@@ -1,0 +1,13 @@
+
+# Dependencias locales
+code/R_LIBS/
+software/
+
+# Resultados generados
+results/*
+!results/.gitkeep
+!results/.gitignore
+
+# Entornos virtuales de Python
+entorno_python/
+.venv/

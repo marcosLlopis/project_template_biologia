@@ -170,9 +170,16 @@ Este procedimiento se basa en la aleatorización
 de redes conservando su secuencia de grados
 \cite{Maslov2002}.
 
-En cada simulación se realizaron 20 intercambios
-por cada arista de la red original, utilizando
-una semilla de aleatorización de 123.
+
+En cada simulación se realizaron
+$20 \times 106 = 2120$ intentos de
+intercambio de aristas mediante la función
+\texttt{keeping\_degseq()} de \texttt{igraph},
+utilizando la semilla de aleatorización 123.
+El procedimiento conservó la secuencia
+de grados de la red, pero no necesariamente
+su número de componentes conexas.
+
 
 Para cada red se calcularon la transitividad
 global y la modularidad de la partición
