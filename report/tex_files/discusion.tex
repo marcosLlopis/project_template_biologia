@@ -253,3 +253,71 @@ respecto al modelo nulo utilizado, pero
 no demuestran por sí solos relaciones
 causales ni interacciones físicas directas
 entre todas las proteínas conectadas.
+
+
+
+\subsection{Robustez estructural y vulnerabilidad de la red}
+
+El análisis de robustez permitió comprobar
+experimentalmente, mediante la eliminación de
+nodos del grafo, la importancia estructural
+de diferentes proteínas identificadas en
+los análisis de centralidad.
+
+Aunque \textit{ALG1} y \textit{ALG3}
+presentaron el mayor grado de la red,
+su eliminación individual no incrementó
+el número de componentes conexas.
+
+En cambio, la eliminación de \textit{ALG2},
+que presentó la mayor intermediación,
+redujo el tamaño de la componente principal
+de 32 a 25 proteínas y aumentó el número
+de componentes de tres a cuatro.
+
+De forma similar, \textit{ATP6V0A2}
+provocó una reducción de la componente
+principal a 26 proteínas.
+
+Estos resultados confirman que el grado
+de una proteína no determina por sí solo
+su importancia para mantener la
+conectividad global de la red.
+
+La comparación de estrategias de eliminación
+mostró que la selección por intermediación
+provocó una fragmentación más temprana
+que la selección por grado.
+
+Sin embargo, la eliminación acumulativa
+de proteínas con elevado grado también
+produjo una pérdida considerable de
+conectividad a partir de la sexta eliminación.
+
+Las dos estrategias dirigidas provocaron
+una fragmentación mayor que la observada,
+en promedio, en las 1000 simulaciones de
+eliminación aleatoria al retirar diez proteínas.
+
+Estos hallazgos indican que la red presenta
+vulnerabilidad estructural frente a la
+eliminación de determinados nodos estratégicos,
+especialmente aquellos que conectan regiones
+diferentes del grafo.
+
+No obstante, las estrategias de eliminación
+dirigida utilizaron rankings de centralidad
+calculados sobre la red original, sin
+recalcularlos después de cada eliminación.
+
+Además, la pérdida de conectividad de una
+red de asociaciones funcionales de STRING
+no equivale necesariamente a la pérdida
+de una función biológica en un organismo.
+
+Por tanto, el análisis permite identificar
+proteínas estructuralmente relevantes y
+formular hipótesis sobre su posible papel
+en la organización de los procesos asociados
+a la N-glicosilación, pero no demuestra
+su esencialidad biológica.

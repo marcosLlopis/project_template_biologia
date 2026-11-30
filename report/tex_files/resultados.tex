@@ -389,3 +389,90 @@ componente y 40 presentaron dos.
 Por tanto, el modelo nulo empleado conservó
 la distribución del grado, pero no la
 fragmentación de la red original.
+
+
+
+\subsection{Robustez frente a la eliminación de proteínas}
+
+Se evaluó la robustez de la red mediante la
+eliminación individual y acumulativa de proteínas.
+La red original presentaba tres componentes
+conexas, con tamaños de 32, 7 y 2 nodos.
+
+\subsubsection{Impacto de la eliminación individual}
+
+La eliminación de \textit{ALG2} produjo la mayor
+reducción de la componente conexa principal,
+que pasó de 32 a 25 proteínas, y aumentó el
+número de componentes de tres a cuatro.
+
+La eliminación de \textit{ATP6V0A2} también
+incrementó el número de componentes a cuatro,
+reduciendo el tamaño de la componente mayor
+a 26 proteínas.
+
+Por el contrario, la eliminación individual
+de \textit{ALG1} o \textit{ALG3}, ambos con
+grado 11, mantuvo tres componentes y dejó
+una componente principal de 31 proteínas.
+
+\begin{table}[htbp]
+\centering
+\caption{Impacto de la eliminación individual
+de proteínas seleccionadas sobre la
+conectividad de la red.}
+\label{tab:robustez_individual}
+\begin{tabular}{lrrr}
+\hline
+Proteína & Grado & Componentes & Componente mayor \\
+\hline
+ALG2 & 6 & 4 & 25 \\
+ATP6V0A2 & 6 & 4 & 26 \\
+MPI & 3 & 4 & 29 \\
+ALG11 & 8 & 4 & 30 \\
+ALG1 & 11 & 3 & 31 \\
+ALG3 & 11 & 3 & 31 \\
+PMM2 & 9 & 3 & 31 \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsubsection{Comparación de estrategias de eliminación}
+
+Se compararon estrategias de eliminación
+acumulativa basadas en grado, intermediación
+y selección aleatoria de proteínas.
+
+Tras eliminar cinco proteínas, la estrategia
+basada en intermediación redujo la componente
+mayor a 17 nodos, frente a 27 mediante grado
+y una media de 26.23 en las 1000 simulaciones
+aleatorias.
+
+La eliminación por intermediación aumentó
+el número de componentes conexas a cinco
+tras cinco eliminaciones, mientras que la
+eliminación por grado mantuvo tres.
+
+Sin embargo, a partir de la sexta eliminación,
+la estrategia basada en grado también produjo
+una fragmentación marcada de la red.
+
+Tras eliminar diez proteínas, la componente
+mayor quedó formada por siete nodos mediante
+la estrategia basada en grado y ocho mediante
+intermediación, frente a una media de 20.88
+en las simulaciones aleatorias.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]
+{../results/analisis_avanzado/robustez_red.pdf}
+\caption{Evolución del número de componentes
+conexas y de la proporción de proteínas
+restantes pertenecientes a la componente mayor
+según tres estrategias de eliminación:
+grado, intermediación y aleatoria.
+Los rankings dirigidos permanecieron fijos.}
+\label{fig:robustez_red}
+\end{figure}

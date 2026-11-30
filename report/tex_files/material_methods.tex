@@ -196,3 +196,45 @@ También se registró el número de componentes
 conexas de las redes aleatorizadas, dado que
 el procedimiento no conserva necesariamente
 la fragmentación original.
+
+
+
+\subsection{Análisis de robustez frente a la eliminación de proteínas}
+
+Para evaluar la vulnerabilidad estructural de la red,
+se estudió el efecto de eliminar proteínas de forma
+individual y acumulativa.
+
+El análisis se realizó sobre la red original
+construida con un umbral STRING de 800, formada
+por 41 nodos, 106 aristas y tres componentes conexas.
+
+En primer lugar, se eliminó individualmente cada
+proteína y se registraron el número de componentes
+conexas y el tamaño de la componente mayor.
+
+Posteriormente, se compararon tres estrategias de
+eliminación acumulativa: selección de proteínas
+por grado descendente, selección por centralidad
+de intermediación descendente y selección aleatoria.
+
+Los rankings de grado e intermediación se calcularon
+sobre la red original y se mantuvieron fijos durante
+cada secuencia de eliminaciones.
+
+Para la estrategia aleatoria se realizaron 1000
+simulaciones independientes utilizando la semilla
+123. En cada simulación se generó un orden aleatorio
+de eliminación de las proteínas.
+
+Se evaluaron desde cero hasta diez eliminaciones,
+registrando el número de componentes conexas,
+el tamaño de la componente mayor y la proporción
+de proteínas restantes pertenecientes a dicha
+componente.
+
+Las estrategias dirigidas se compararon con
+los valores medios obtenidos mediante eliminación
+aleatoria, con el objetivo de identificar
+diferencias en la vulnerabilidad estructural
+de la red.
