@@ -62,17 +62,43 @@
 		\begin{abstractbox}
 			\begin{abstract}
 			
-			 Se analizaron los genes asociados al fenotipo HP:0012347, correspondiente a una alteración de la N-glicosilación de proteínas.
-             A partir de 50 genes anotados en Human Phenotype Ontology, se construyó una red de asociaciones funcionales mediante STRING v12.5, utilizando un umbral de confianza de 800. La red resultante estuvo formada por 41 nodos y 106 aristas,
-             distribuidos en tres componentes conexas. El algoritmo de Louvain identificó siete comunidades, cuya caracterización funcional mediante Gene Ontology mostró asociaciones con procesos de N-glicosilación, biosíntesis de glicoproteínas y transporte intracelular.
-			 El análisis topológico reveló una densidad de 0.1293, una transitividad de 0.6263 y una distribución heterogénea del grado, con un coeficiente de variación del 53.30\%.
-			 Los genes ALG1 y ALG3 presentaron la mayor
-			 conectividad, mientras que ALG2 destacó por su
-			 centralidad de intermediación y su condición
-			 de punto de articulación. MPI presentó el
-			 mayor coeficiente de participación entre comunidades.
-			 En conjunto, la combinación de análisis funcionales y topológicos permitió identificar diferentes
-			 perfiles de relevancia estructural entre las proteínas asociadas al fenotipo.
+			 Se estudió la organización de los genes asociados al fenotipo HP:0012347, relacionado con alteraciones 
+			 de la N-glicosilación de proteínas, mediante un enfoque de Biología de Sistemas.
+			A partir de 50 genes anotados en Human Phenotype Ontology, se construyó una red de asociaciones
+			proteicas con STRING v12.5 y un umbral de confianza de 800. La red resultante contenía 41 nodos y
+			106 aristas, distribuidos en tres componentes conexas.
+
+			El algoritmo de Louvain identificó siete comunidades,
+			cuyo enriquecimiento funcional mostró asociaciones
+			con procesos de N-glicosilación, biosíntesis de
+			glicoproteínas y transporte intracelular.
+
+			El análisis topológico mostró una transitividad
+			de 0.6263 y una distribución heterogénea del grado.
+			Los genes \textit{ALG1} y \textit{ALG3} presentaron
+			la mayor conectividad, mientras que \textit{ALG2}
+			destacó por su intermediación y condición de
+			punto de articulación.
+
+			El análisis de sensibilidad evidenció cambios en
+			la topología al variar el umbral de STRING entre
+			600 y 900. Además, la comparación con 1000 redes
+			aleatorizadas que conservaban la secuencia de
+			grados mostró una transitividad y una modularidad
+			superiores a las esperadas bajo dicho modelo nulo
+			($p_{\mathrm{emp}}\approx 0.001$ en ambos casos).
+
+			Finalmente, el análisis de robustez mostró que la
+			eliminación de \textit{ALG2} redujo la componente
+			conexa principal de 32 a 25 proteínas, frente a
+			31 tras eliminar \textit{ALG1}.
+
+			En conjunto, los resultados muestran una organización
+			topológica que no se explica únicamente por la
+			distribución del grado y permiten identificar
+			proteínas con diferentes perfiles de relevancia
+			estructural, sin establecer relaciones causales
+			ni demostrar esencialidad biológica.
 
 			\end{abstract}
 			\begin{keyword}
@@ -81,6 +107,7 @@
 				\kwd{STRING}
 				\kwd{red de interacción}
 				\kwd{enriquecimiento funcional}
+				\kwd{robustez de redes}
 			\end{keyword}
 		\end{abstractbox}
 	
